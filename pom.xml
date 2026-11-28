@@ -22,7 +22,7 @@
 		<!-- springdoc 3.1.x/3.2.x é a série para Spring Boot 4.1 (a 2.x é para Boot 3); não é gerenciado pelo Boot -->
 		<!-- O springdoc 3.x traz um segundo stack Jackson 2 (databind/core/yaml) ao lado do Jackson 3 do Boot: acompanhar
 		     as atualizações de segurança dos dois e do próprio springdoc, que não vem no BOM do Boot. -->
-		<springdoc.version>3.2.0</springdoc.version>
+		<springdoc.version>3.2.1</springdoc.version>
 	</properties>
 	<dependencies>
 		<dependency>
